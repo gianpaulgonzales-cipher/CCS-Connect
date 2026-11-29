@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="CCS Connect mark">
+<rect width="96" height="96" rx="24" fill="#0b1b2d"/>
+<path d="M23 28h50v40H23z" fill="none" stroke="#65d9e8" stroke-width="3"/>
+<path d="M34 40l-8 8 8 8M62 40l8 8-8 8M54 36l-12 24" fill="none" stroke="#f4f8fb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="73" cy="24" r="6" fill="#65d9e8"/>
+</svg>
